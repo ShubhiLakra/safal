@@ -349,8 +349,14 @@ footer{ text-align:center; padding:50px 20px 70px; font-size:11px; letter-spacin
   <svg id="icon-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
   <svg id="icon-pause" viewBox="0 0 24 24" style="display:none"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
 </div>
-<audio id="bg-audio" loop preload="none">
-  <!-- Add your own track: <source src="your-song.mp3" type="audio/mpeg"> -->
+  <audio id="bgMusic" loop>
+    <source src="tum se hi.mp3" type="audio/mpeg">
+
+<script>
+window.addEventListener("click", function () {
+    document.getElementById("bgMusic").play();
+}, { once: true });
+</script>
 </audio>
 
 <!-- ============ HERO ============ -->
@@ -439,7 +445,10 @@ footer{ text-align:center; padding:50px 20px 70px; font-size:11px; letter-spacin
     </defs>
     <path d="M23.6,0c-3.4,0-6.3,2-7.6,4.9C14.7,2,11.8,0,8.4,0C3.8,0,0,3.8,0,8.4c0,9.4,16,21.2,16,21.2s16-11.8,16-21.2C32,3.8,28.2,0,23.6,0z" fill="url(#heartGrad)"/>
   </svg>
-  <div class="final-photo fade-up"></div>
+  <div class="final-photo fade-up">
+    <img src="ourphoto.jpg" alt="Us">
+</div>
+  
   <button class="glow-btn fade-up" id="replay-btn">Read This Again Whenever You Need To Remember How Much You Mean To Me</button>
 </section>
 
@@ -488,7 +497,7 @@ const reasonsList = [
 "How you make a house feel like home",
 "The way you believe in me, even when I don't",
 "Your honesty, even when it's hard to say",
-"How you dance when you think no one's watching",
+"How you are you",
 "The way you care for the people around you",
 "Your endless curiosity about the world",
 "How you forgive easily and love harder",
@@ -505,12 +514,12 @@ const reasonsList = [
 "Your hands, and everything they build",
 "How you celebrate my wins like they're yours",
 "The way you apologize when you're wrong",
-"Your taste in music that I've stolen completely",
+"Your taste in music",
 "How you make me laugh until I can't breathe",
 "The way you check in on me without being asked",
 "Your wild, specific dreams for the future",
-"How you remember how I take my coffee",
-"The way you hum without noticing",
+"How you remember everything about me",
+"The way you are a child by heart",
 "Your bravery in choosing me, every day",
 "How calm you make chaos feel",
 "The way you say 'I love you' like it still means something new",
@@ -523,10 +532,10 @@ const reasonsList = [
 "Your patience teaching me things I'm bad at",
 "How you find joy in small, simple things",
 "The way you say my flaws like they're features",
-"Your handwriting, and the notes you leave",
+"Your handwriting",
 "How you protect the people you love fiercely",
 "The way you trust me with your fears",
-"Your playlists made just for me",
+"Your playlists",
 "How you make every plan feel like an adventure",
 "The way you stand up for what's right",
 "Your ability to make anywhere feel like ours",
@@ -558,7 +567,7 @@ const reasonsList = [
 "The way you say 'us' like it's a fact, not a hope",
 "Your loyalty in rooms I'm not even in",
 "How you make my family feel like yours",
-"The way you remember anniversaries I forget",
+"The way you remember anniversaries",
 "Your softness after a long, hard day",
 "How you make compromise feel like teamwork",
 "The way you look at me like nothing else exists",
@@ -568,7 +577,7 @@ const reasonsList = [
 "Your unwavering belief in 'us'",
 "How every ordinary Tuesday becomes extraordinary with you",
 "The way you say 'I'm proud of you'",
-"Your hand on my back in crowded rooms",
+"Your hand in my hand",
 "How you turned into my favorite person",
 "The way you make forever sound achievable",
 "Simply, completely — you, exactly as you are"
@@ -576,25 +585,25 @@ const reasonsList = [
 
 const notesData = [
   {text:"You make ordinary Tuesdays feel like something worth remembering.", color:"black"},
-  {text:"Remember when we got lost and didn't care?", color:"pink"},
+  {text:"Remember when i introduced you to my faculty?", color:"pink"},
   {text:"\"You're my favorite person in any room.\"", color:"black"},
   {text:"That inside joke only we understand 😄", color:"pink"},
   {text:"Thank you for staying, even on the hard days.", color:"black"},
-  {text:"You taste-tested everything I cooked, even the bad ones.", color:"pink"},
-  {text:"I still smile thinking about that one rainy night.", color:"black"},
+  {text:"Your last birthday's cheese cakeeeee.", color:"pink"},
+  {text:"I still smile thinking about how you look at me when i drive.", color:"black"},
   {text:"You make 'home' a feeling, not a place.", color:"pink"},
   {text:"\"Forever feels too short with you.\"", color:"black"},
-  {text:"The way you fell asleep mid-sentence, every time.", color:"pink"},
+  {text:"I love you.", color:"pink"},
   {text:"You make my chaos feel manageable.", color:"black"},
-  {text:"That trip we almost didn't take — best decision ever.", color:"pink"}
+  {text:"YOU + ME = WHOLE WORLD.", color:"pink"}
 ];
 
 const memoriesList = [
-  "The night we stayed up talking until the sky turned orange.",
-  "That terrible movie we both pretended to like, just to stay a little longer.",
-  "The time you got us lost on purpose, just for a longer walk together.",
+  "The long conversations.",
+  "That terrible movie we both pretended to like.",
+  "The time we were just happy with just being together.",
   "The first time you said my name like it was something precious.",
-  "That quiet morning where nothing happened, and it was perfect anyway.",
+  "That quiet day where nothing happened, and it was perfect anyway.",
   "The look on your face when you realized I remembered the small thing you mentioned once.",
 ];
 
@@ -610,7 +619,8 @@ This is just one letter, in a world I built entirely for you. There are a hundre
 
 So let this be simple: thank you for choosing this, choosing us, choosing me. I will spend every day trying to deserve it.
 
-Forever yours,`;
+Forever yours,
+SAFAL`;
 
 /* ============================================================
    BUILD: TIMELINE
